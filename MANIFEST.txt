@@ -1,0 +1,16 @@
+VinylKit file manifest
+======================
+index.html            the whole app (single file)
+README.md             overview, maths, QA
+qa-test.js            68-assertion jsdom QA suite
+vinylkit-hero.webp    turntable hero photo (AI-generated)
+vinylkit-flatlay.webp record-crate photo (AI-generated)
+favicon.svg           spinning-disc icon
+404.html              wrong-groove page
+robots.txt            crawler rules
+sitemap.xml           single-URL sitemap
+LICENSE               MIT
+.nojekyll             serve files as-is on GitHub Pages
+CHANGELOG.md          release notes
+DECK.md SHELF.md SETUP.md CARE.md GUIDES.md   feature notes
+EXAMPLES.md FAQ.md PRIVACY.md ACCESSIBILITY.md CONTRIBUTING.md
